@@ -1,4 +1,4 @@
-import { Box, Grid, Paper } from "@mui/material";
+import { Grid } from "@mui/material";
 
 // material UI default breakpoints
 // xs, extra-small: 0px
